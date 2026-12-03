@@ -1,0 +1,49 @@
+﻿# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Credentials and certificates
+/credentials/
+**/credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private production data (root-level only)
+/data/
+/logs/
+/resume/
+
+# Database files and backups
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.db-wal
+**/*.db-shm
+**/*.bak
+
+# Personal exports and runtime logs
+**/*.log
+**/*.csv
+**/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv312/
+venv/
+.pytest_cache/
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db

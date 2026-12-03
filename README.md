@@ -34,7 +34,7 @@ flowchart LR
 
 ## 3. Technology Stack
 
-- **Frontend:** React 18, TypeScript 5.6, Vite 5.4, Tailwind CSS 3.4, Lucide Icons, Recharts, Framer Motion, `@rollup/wasm-node` (Windows Smart App Control compatible).
+- **Frontend:** React 18, TypeScript 5.6, Vite 6.4.6, Tailwind CSS 3.4, Lucide Icons, Recharts, Framer Motion, `@rollup/wasm-node` (Windows Smart App Control compatible).
 - **Backend API:** FastAPI (`0.115.6`), Uvicorn (`0.32.1`), Pydantic, Python `sqlite3` (`?mode=ro`), `httpx` (testing).
 
 ---
